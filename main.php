@@ -103,6 +103,17 @@
             </div>
         </section>
 
+        <!-- Demandante -->
+        <section class="destaque-demandante section-margin" aria-labelledby="titulo-demandante">
+            <img src="src/public/img/escola-gani.jpg" alt="" width="680" height="382" loading="lazy">
+            <div class="destaque-demandante-texto">
+                <span class="eyebrow">Nosso demandante</span>
+                <h2 id="titulo-demandante">Escolas Lubavitch – Gani</h2>
+                <p>É nas Escolas Lubavitch e Gani que levamos o pensamento computacional desplugado para a sala de aula, com turmas de 4º e 5º ano. Conheça a escola, a demanda que identificamos e como a parceria começou.</p>
+                <a href="demandante.php" class="btn-secundario">Conheça a parceria →</a>
+            </div>
+        </section>
+
         <!-- Equipe -->
         <section class="equipe section-margin" aria-labelledby="titulo-equipe">
             <div class="titulo-secao">

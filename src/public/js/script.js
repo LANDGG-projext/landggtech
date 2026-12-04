@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Fecha o menu se a tela for redimensionada para o layout desktop
-    window.matchMedia('(min-width: 901px)').addEventListener('change', (mq) => {
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', (mq) => {
         if (mq.matches) definirMenu(false);
     });
 });
