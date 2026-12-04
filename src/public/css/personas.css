@@ -1,53 +1,105 @@
-.page-content h1 { 
-    text-align: center; 
-    color: var(--roxo-claro); 
-    margin-bottom: var(--espaco-xl); 
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: clamp(32px, 6vw, 56px);
 }
 
-.lista-personas { 
-    display: flex; 
-    flex-direction: column; 
-    gap: var(--espaco-lg); 
+.titulo-pagina h1 {
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    font-weight: 800;
+    margin-bottom: var(--espaco-sm);
 }
 
-.persona-perfil { 
-    display: flex; 
-    align-items: center; 
-    gap: var(--espaco-lg); 
-    background: var(--bg-cartao); 
-    padding: var(--espaco-lg); 
-    border-radius: var(--raio-lg); 
-    border: 1px solid var(--borda-clara); 
-    transition: var(--transicao-padrao); 
+.titulo-pagina p {
+    color: var(--texto-secundario);
+    max-width: 52ch;
+    margin: 0 auto;
 }
 
-.persona-perfil:hover { 
-    border-color: var(--roxo-claro); 
-    box-shadow: var(--sombra-roxa); 
+.lista-personas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-md);
 }
 
-.persona-perfil img { 
-    width: 150px; 
-    height: 150px; 
-    border-radius: 50%; 
-    object-fit: cover; 
-    border: 3px solid var(--roxo-escuro); 
-    flex-shrink: 0; 
+.persona-perfil {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espaco-md);
+    background: var(--bg-cartao);
+    padding: clamp(20px, 3vw, 28px);
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-clara);
+    transition: border-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
 }
 
-.persona-info h2 { 
-    color: var(--texto-primario); 
-    margin-bottom: var(--espaco-sm); 
+.persona-perfil:hover,
+.persona-perfil:target {
+    border-color: var(--roxo-claro);
+    box-shadow: var(--sombra-roxa);
 }
 
-.persona-info p { 
-    color: var(--texto-secundario); 
-    line-height: 1.6; 
+.persona-perfil img {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--roxo-escuro);
+    flex-shrink: 0;
 }
 
-@media (max-width: 768px) {
-    .persona-perfil { 
-        flex-direction: column; 
-        text-align: center; 
+.persona-papel {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--roxo-claro);
+    margin-bottom: 4px;
+}
+
+.persona-info h2 {
+    color: var(--texto-primario);
+    font-size: 1.15rem;
+    margin-bottom: var(--espaco-xs);
+}
+
+.persona-info p {
+    color: var(--texto-secundario);
+    font-size: 0.93rem;
+    line-height: 1.65;
+}
+
+.link-swot {
+    text-align: center;
+    color: var(--texto-secundario);
+    margin-top: clamp(32px, 6vw, 48px);
+}
+
+.link-swot a {
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.link-swot a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+    .lista-personas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .persona-perfil {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .persona-perfil img {
+        width: 112px;
+        height: 112px;
     }
 }

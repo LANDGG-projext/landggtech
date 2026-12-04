@@ -1,0 +1,5 @@
+# Mensagens do formulário salvas no ambiente de teste (dados pessoais)
+mensagens_locais.txt
+*.log
+.DS_Store
+.vscode/

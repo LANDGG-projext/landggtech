@@ -2,46 +2,41 @@
     $css_especifico = 'index.css';
     include_once 'src/components/head.php';
 ?>
-    <main class="page-wrapper">
-        <div class="container">
+    <main class="page-wrapper" id="conteudo">
+        <div class="container splash">
 
-            <span class="mission-tag" role="text" aria-label="Missão">
-                PENSAMENTO COMPUTACIONAL
-            </span>
+            <span class="mission-tag">Pensamento computacional</span>
 
-            <div class="logo-wrapper">
-                <div class="logo-container">
-                    <img
-                        src="src/public/img/logo-removebg-preview.png"
-                        alt="LANDGG Technology - Logo"
-                        width="450"
-                        height="auto"
-                        loading="eager"
-                    >
-                </div>
-            </div>
+            <h1 class="logo-wrapper">
+                <img
+                    src="src/public/img/logo-landgg.png"
+                    alt="LANDGG Technology"
+                    width="590"
+                    height="507"
+                    fetchpriority="high"
+                >
+            </h1>
 
-            <div class="divider" role="presentation"></div>
+            <div class="divider" aria-hidden="true"></div>
 
             <p class="description">
                 Desplugue a tela, conecte a mente.<br>
-                <strong class="highlight">Educação tecnológica</strong> sem depender de telas.
+                <strong>Educação tecnológica</strong> sem depender de telas.
             </p>
 
-            <a href="main.php" class="btn-cta" aria-label="Conheça nossa metodologia">
-                CONHEÇA NOSSA METODOLOGIA
+            <a href="main.php" class="btn-cta">
+                Conheça nossa metodologia
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
 
-            <footer class="footer-tag">
-                <span>Landgg</span>
-                <span class="separator">•</span>
-                <span>Projeto de Extensão</span>
-                <span class="separator">•</span>
-                <time datetime="2026">2026</time>
-            </footer>
+            <p class="footer-tag">
+                <span>LANDGG</span>
+                <span class="separator" aria-hidden="true">•</span>
+                <span>Extensão IFSP</span>
+                <span class="separator" aria-hidden="true">•</span>
+                <span><?= date('Y') ?></span>
+            </p>
         </div>
     </main>
-
-    <script src="src/public/js/script.js"></script>
 </body>
 </html>
