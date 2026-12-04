@@ -15,6 +15,7 @@
                 <li><a href="personas.php">Equipe</a></li>
                 <li><a href="swot.php">Análise SWOT</a></li>
                 <li><a href="contatos.php">Contato</a></li>
+                <li><a href="demandante.php">Demandante</a></li>
             </ul>
         </nav>
 
