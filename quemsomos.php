@@ -48,7 +48,7 @@
         <section class="detalhes-acoes" aria-labelledby="titulo-ajuda">
             <div class="titulo-secao">
                 <h2 id="titulo-ajuda">Como podemos ajudar nossos demandantes</h2>
-                <p>Quatro frentes de atuação para escolas, instituições e comunidade.</p>
+                <p>Quatro frentes de atuação para escolas, instituições e comunidade. Hoje, nosso demandante são as <a href="demandante.php">Escolas Lubavitch – Gani</a>.</p>
             </div>
 
             <div class="lista-acoes">

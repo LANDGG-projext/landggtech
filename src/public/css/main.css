@@ -36,28 +36,6 @@
     padding-inline: 26px;
 }
 
-.btn-secundario {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 14px 26px;
-    border-radius: var(--raio-md);
-    border: 1px solid var(--borda-media);
-    color: var(--texto-primario);
-    font-weight: 600;
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-decoration: none;
-    transition: border-color var(--transicao-padrao), background var(--transicao-padrao);
-}
-
-.btn-secundario:hover {
-    border-color: var(--roxo-claro);
-    background: var(--roxo-suave);
-}
-
 .hero-foto img {
     width: 100%;
     aspect-ratio: 4 / 5;
@@ -357,4 +335,63 @@
     .card-persona p {
         font-size: 0.68rem;
     }
+}
+
+/* ---------- Destaque do demandante ---------- */
+.destaque-demandante {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: clamp(20px, 4vw, 40px);
+    padding: clamp(16px, 3vw, 24px);
+    border-radius: var(--raio-md);
+    border: 1px solid rgba(168, 127, 255, 0.25);
+    background:
+        radial-gradient(circle at 100% 0%, rgba(112, 68, 214, 0.22), transparent 60%),
+        var(--bg-cartao);
+}
+
+.destaque-demandante img {
+    width: 100%;
+    height: 100%;
+    min-height: 200px;
+    object-fit: cover;
+    border-radius: var(--raio-sm);
+}
+
+.destaque-demandante h2 {
+    font-size: clamp(1.4rem, 3.5vw, 1.8rem);
+    margin-bottom: var(--espaco-sm);
+}
+
+.destaque-demandante p {
+    color: var(--texto-secundario);
+    line-height: 1.7;
+    margin-bottom: var(--espaco-md);
+}
+
+@media (max-width: 760px) {
+    .destaque-demandante {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .destaque-demandante img {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .destaque-demandante .btn-secundario {
+        width: 100%;
+    }
+}
+
+.acoes .titulo-secao a {
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.acoes .titulo-secao a:hover {
+    text-decoration: underline;
 }

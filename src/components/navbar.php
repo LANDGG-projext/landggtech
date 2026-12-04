@@ -5,6 +5,8 @@
         'personas.php'  => 'Equipe',
         'swot.php'      => 'Análise SWOT',
         'contatos.php'  => 'Contato',
+        'demandante.php' => 'Demandante',
+        'acoes.php'     => 'Ações',
     ];
 ?>
 <header class="navbar">

@@ -86,7 +86,7 @@
         <section class="acoes section-margin" aria-labelledby="titulo-acoes">
             <div class="titulo-secao">
                 <h2 id="titulo-acoes">Nossas Ações de Extensão</h2>
-                <p>Como a LANDGG atua junto às escolas e à comunidade.</p>
+                <p>Como a LANDGG atua junto às escolas e à comunidade. <a href="acoes.php">Veja o que fizemos neste semestre →</a></p>
             </div>
 
             <div class="cards-acoes">
@@ -100,6 +100,17 @@
                         <span class="card-link" aria-hidden="true">Saiba mais →</span>
                     </a>
                 <?php endforeach; ?>
+            </div>
+        </section>
+
+        <!-- Demandante -->
+        <section class="destaque-demandante section-margin" aria-labelledby="titulo-demandante">
+            <img src="src/public/img/escola-gani.jpg" alt="" width="680" height="382" loading="lazy">
+            <div class="destaque-demandante-texto">
+                <span class="eyebrow">Nosso demandante</span>
+                <h2 id="titulo-demandante">Escolas Lubavitch – Gani</h2>
+                <p>É nas Escolas Lubavitch e Gani que levamos o pensamento computacional desplugado para a sala de aula, com turmas de 4º e 5º ano. Conheça a escola, a demanda que identificamos e como a parceria começou.</p>
+                <a href="demandante.php" class="btn-secundario">Conheça a parceria →</a>
             </div>
         </section>
 
