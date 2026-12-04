@@ -225,7 +225,7 @@
 
 .atalhos-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: var(--espaco-sm);
 }
 
@@ -288,7 +288,7 @@
     }
 
     .atalhos-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
     }
 }
 
@@ -346,6 +346,17 @@
 
 @media (max-width: 560px) {
     .turmas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.bloco p a {
+    color: var(--roxo-claro);
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .atalhos-grid {
         grid-template-columns: 1fr;
     }
 }

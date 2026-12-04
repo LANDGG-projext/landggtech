@@ -67,7 +67,7 @@
                 <p>
                     A parceria nasceu pelo <strong>Prof. Cleber Silva de Oliveira</strong>, do IFSP Câmpus
                     Guarulhos, que nos apresentou à escola e intermediou todo o contato. A escola se
-                    interessou pela proposta e passou a receber as aulas da LANDGG como parte do
+                    interessou pela proposta e passou a receber as <a href="acoes.php">aulas da LANDGG</a> como parte do
                     projeto de extensão.
                 </p>
             </article>
@@ -158,6 +158,10 @@
         <aside class="demandante-atalhos">
             <h2>Continue conhecendo a LANDGG</h2>
             <div class="atalhos-grid">
+                <a href="acoes.php" class="atalho">
+                    <strong>Nossas ações</strong>
+                    <span>As aulas do semestre na escola</span>
+                </a>
                 <a href="main.php" class="atalho">
                     <strong>Página inicial</strong>
                     <span>Missão, visão, valores e equipe</span>

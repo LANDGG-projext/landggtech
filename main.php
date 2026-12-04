@@ -86,7 +86,7 @@
         <section class="acoes section-margin" aria-labelledby="titulo-acoes">
             <div class="titulo-secao">
                 <h2 id="titulo-acoes">Nossas Ações de Extensão</h2>
-                <p>Como a LANDGG atua junto às escolas e à comunidade.</p>
+                <p>Como a LANDGG atua junto às escolas e à comunidade. <a href="acoes.php">Veja o que fizemos neste semestre →</a></p>
             </div>
 
             <div class="cards-acoes">

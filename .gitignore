@@ -3,3 +3,7 @@ mensagens_locais.txt
 *.log
 .DS_Store
 .vscode/
+
+# Material de aula completo (autoral): fica só local até a equipe decidir publicar.
+# Para incluir no repositório, remova esta linha.
+src/materiais/

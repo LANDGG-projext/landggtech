@@ -249,6 +249,28 @@ button {
     transform: translateY(0);
 }
 
+.btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 26px;
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-media);
+    color: var(--texto-primario);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color var(--transicao-padrao), background var(--transicao-padrao);
+}
+
+.btn-secundario:hover {
+    border-color: var(--roxo-claro);
+    background: var(--roxo-suave);
+}
+
 /* ---------- Navbar ---------- */
 .navbar {
     position: fixed;
@@ -455,6 +477,20 @@ button {
 }
 
 /* ---------- Responsivo ---------- */
+/* Telas médias (notebooks pequenos): links mais compactos para os 7 itens caberem */
+@media (min-width: 1024px) and (max-width: 1199px) {
+    .nav-links {
+        gap: 2px;
+    }
+
+    .nav-links a {
+        padding: 8px 10px;
+        font-size: 0.75rem;
+        letter-spacing: 0.06em;
+    }
+}
+
+
 @media (max-width: 1023px) {
     .nav-mobile-btn {
         display: flex;

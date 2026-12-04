@@ -36,28 +36,6 @@
     padding-inline: 26px;
 }
 
-.btn-secundario {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 14px 26px;
-    border-radius: var(--raio-md);
-    border: 1px solid var(--borda-media);
-    color: var(--texto-primario);
-    font-weight: 600;
-    font-size: 0.85rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-decoration: none;
-    transition: border-color var(--transicao-padrao), background var(--transicao-padrao);
-}
-
-.btn-secundario:hover {
-    border-color: var(--roxo-claro);
-    background: var(--roxo-suave);
-}
-
 .hero-foto img {
     width: 100%;
     aspect-ratio: 4 / 5;
@@ -406,4 +384,14 @@
     .destaque-demandante .btn-secundario {
         width: 100%;
     }
+}
+
+.acoes .titulo-secao a {
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.acoes .titulo-secao a:hover {
+    text-decoration: underline;
 }
