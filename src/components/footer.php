@@ -1,31 +1,38 @@
 <footer class="main-footer">
     <div class="footer-content">
         <div class="footer-brand">
-            <h3 class="highlight">LANDGG Technology</h3>
-            <p>Educação tecnológica sem depender de telas</p>
+            <a href="index.php" class="footer-logo">
+                <img src="src/public/img/logo-landgg.png" alt="LANDGG Technology" width="96" height="82" loading="lazy">
+            </a>
+            <p>Desplugue a tela, conecte a mente. Educação tecnológica sem depender de telas.</p>
         </div>
-        
-        <div class="footer-links">
-            <h4>Navegação</h4>
+
+        <nav class="footer-links" aria-label="Rodapé">
+            <h2 class="footer-titulo">Navegação</h2>
             <ul>
-                <li><a href="main.php">Portal</a></li>
-                <li><a href="quemsomos.php">Nossa História</a></li>
-                <li><a href="personas.php">Personas</a></li>
+                <li><a href="main.php">Início</a></li>
+                <li><a href="quemsomos.php">Quem Somos</a></li>
+                <li><a href="personas.php">Equipe</a></li>
                 <li><a href="swot.php">Análise SWOT</a></li>
+                <li><a href="contatos.php">Contato</a></li>
             </ul>
-        </div>
-        
+        </nav>
+
         <div class="footer-info">
-            <h4>Engenharia da Computação</h4>
-            <p>Projeto de Extensão - IFSP Guarulhos</p>
+            <h2 class="footer-titulo">Projeto de Extensão</h2>
+            <p>Engenharia da Computação<br>IFSP Câmpus Guarulhos</p>
+            <p><a href="mailto:andggprojetodeextensao@gmail.com">andggprojetodeextensao@<wbr>gmail.com</a></p>
         </div>
     </div>
-    
+
     <div class="footer-bottom">
-        <p>&copy; <?php echo date("Y"); ?> LANDGG - Todos os direitos reservados.</p>
+        <p>&copy; <?= date('Y') ?> LANDGG Technology. Todos os direitos reservados.</p>
     </div>
 </footer>
 
-<script src="src/public/js/script.js"></script>
+<script src="<?= asset_versao('src/public/js/script.js') ?>"></script>
+<?php if (!empty($js_especifico)): ?>
+<script src="<?= asset_versao('src/public/js/' . $js_especifico) ?>"></script>
+<?php endif; ?>
 </body>
 </html>

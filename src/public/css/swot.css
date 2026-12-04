@@ -1,6 +1,6 @@
-/* Container wide override for SWOT page */
+/* Container mais largo para a página SWOT */
 .container-swot-wide {
-    max-width: 1200px !important;
+    max-width: 1200px;
 }
 
 /* Header styling */
@@ -10,21 +10,24 @@
 }
 
 .swot-header h1 {
-    font-size: 2.5rem;
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    font-weight: 800;
     color: var(--texto-primario);
     margin-bottom: var(--espaco-sm);
 }
 
 .swot-header .subtitle {
     color: var(--texto-secundario);
-    font-size: 1.1rem;
+    font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+    max-width: 52ch;
+    margin: 0 auto;
 }
 
 /* Main Tab Navigation */
 .swot-tabs-nav {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: var(--espaco-sm);
     margin-bottom: var(--espaco-lg);
     border-bottom: 1px solid var(--borda-clara);
     padding-bottom: 20px;
@@ -35,10 +38,11 @@
     border: 1px solid var(--borda-clara);
     color: var(--texto-secundario);
     padding: 12px 24px;
+    min-height: 48px;
     border-radius: var(--raio-sm);
     font-weight: 600;
     cursor: pointer;
-    font-size: 1rem;
+    font-size: 0.95rem;
     transition: var(--transicao-padrao);
 }
 
@@ -69,8 +73,7 @@
 .swot-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: var(--espaco-lg);
-    margin-top: var(--espaco-lg);
+    gap: var(--espaco-md);
 }
 
 /* Cards */
@@ -78,7 +81,7 @@
     background: rgba(255, 255, 255, 0.01);
     border: 1px solid var(--borda-clara);
     border-radius: var(--raio-md);
-    padding: var(--espaco-lg);
+    padding: clamp(20px, 3vw, 32px);
     transition: all var(--transicao-padrao);
     position: relative;
     overflow: hidden;
@@ -132,10 +135,9 @@
 
 .card-desc {
     font-size: 0.9rem;
-    color: var(--texto-secundario);
+    color: var(--texto-terciario);
     margin-bottom: var(--espaco-md);
     font-style: italic;
-    opacity: 0.8;
 }
 
 /* SWOT Lists */
@@ -163,20 +165,20 @@
     transition: var(--transicao-padrao);
 }
 
-/* Colors styling for SWOT - Unified Dark Purple Brand Palette */
-.swot-card::before { background: var(--roxo-escuro); }
-.swot-card .card-icon { background: rgba(112, 68, 214, 0.1); color: var(--roxo-escuro); }
+/* Cores da marca nos cards SWOT */
+.swot-card::before { background: var(--gradiente-principal); }
+.swot-card .card-icon { background: rgba(112, 68, 214, 0.18); color: var(--roxo-claro); }
 .swot-card:hover { box-shadow: var(--sombra-roxa-forte); border-color: var(--roxo-escuro); }
-.swot-card .swot-list li::before { color: var(--roxo-escuro); }
+.swot-card .swot-list li::before { color: var(--roxo-claro); }
 .swot-card:hover .card-icon { background: var(--roxo-escuro); color: #FFFFFF; }
 
 
 /* 2. Team Explorer Layout */
 .team-explorer {
     display: grid;
-    grid-template-columns: 280px 1fr;
-    gap: 30px;
-    margin-top: var(--espaco-md);
+    grid-template-columns: 250px 1fr;
+    gap: var(--espaco-md);
+    align-items: start;
 }
 
 /* Sidebar selector list */
@@ -186,14 +188,22 @@
     gap: 12px;
 }
 
+.members-list {
+    position: sticky;
+    top: calc(var(--altura-navbar) + 16px);
+}
+
 .member-selector {
     display: flex;
     align-items: center;
-    gap: 15px;
-    padding: 12px 16px;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 14px;
     background: rgba(255, 255, 255, 0.02);
     border: 1px solid var(--borda-clara);
     border-radius: var(--raio-sm);
+    color: inherit;
+    text-align: left;
     cursor: pointer;
     transition: var(--transicao-padrao);
 }
@@ -205,16 +215,23 @@
     object-fit: cover;
     border: 2px solid transparent;
     transition: var(--transicao-padrao);
+    flex-shrink: 0;
 }
 
-.member-selector-info h3 {
-    font-size: 0.95rem;
+.member-selector-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.member-selector-nome {
+    font-size: 0.92rem;
     color: var(--texto-primario);
-    margin-bottom: 2px;
     font-weight: 600;
+    line-height: 1.3;
 }
 
-.member-selector-info span {
+.member-selector-papel {
     font-size: 0.75rem;
     color: var(--texto-secundario);
 }
@@ -239,8 +256,9 @@
     background: rgba(255, 255, 255, 0.01);
     border: 1px solid var(--borda-clara);
     border-radius: var(--raio-md);
-    padding: var(--espaco-lg);
+    padding: clamp(16px, 3vw, 32px);
     min-height: 500px;
+    min-width: 0;
     position: relative;
 }
 
@@ -250,8 +268,8 @@
 
 .member-detail-content.active {
     display: grid;
-    grid-template-columns: 300px 1fr;
-    gap: 40px;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 32px;
     animation: fadeIn 0.4s ease-in-out;
 }
 
@@ -262,7 +280,7 @@
     align-items: center;
     text-align: center;
     border-right: 1px solid var(--borda-clara);
-    padding-right: 30px;
+    padding-right: 28px;
 }
 
 .member-card-left img {
@@ -282,12 +300,12 @@
 }
 
 .member-card-left .member-role {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     color: var(--roxo-claro);
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 12px;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
 }
 
 .member-card-left .member-course {
@@ -351,6 +369,11 @@
     transition: var(--transicao-padrao);
 }
 
+.tag-competencia {
+    border-color: rgba(168, 127, 255, 0.45);
+    color: var(--texto-primario);
+}
+
 .tech-tag:hover {
     background: rgba(168, 124, 255, 0.15);
     color: var(--texto-primario);
@@ -390,18 +413,15 @@
     border-radius: var(--raio-sm) 0 0 var(--raio-sm);
 }
 
-.mini-swot-card h3 {
-    font-size: 1.05rem;
+.mini-swot-card h4 {
+    font-size: 1rem;
     font-weight: 700;
     margin-bottom: 10px;
-    color: var(--texto-primario);
+    color: var(--roxo-claro);
 }
 
-.mini-swot-card::before { 
-    background: var(--roxo-escuro); 
-}
-.mini-swot-card h3 { 
-    color: var(--roxo-escuro); 
+.mini-swot-card::before {
+    background: var(--gradiente-principal);
 }
 
 .mini-swot-list {
@@ -428,8 +448,8 @@
     font-size: 0.8rem;
 }
 
-.mini-swot-list li::before { 
-    color: var(--roxo-escuro); 
+.mini-swot-list li::before {
+    color: var(--roxo-claro);
 }
 
 /* Soft Skills Progress bars */
@@ -495,7 +515,7 @@
 }
 
 .skill-actions {
-    font-size: 0.72rem;
+    font-size: 0.78rem;
     color: var(--texto-secundario);
     line-height: 1.4;
     padding-top: 6px;
@@ -503,7 +523,7 @@
 }
 
 .skill-actions strong {
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.75);
     display: block;
     margin-bottom: 2px;
 }
@@ -527,49 +547,47 @@
     font-weight: 700;
 }
 
-/* Responsiveness */
-@media (max-width: 1024px) {
+/* ---------- Responsivo ---------- */
+@media (max-width: 1100px) {
     .member-detail-content.active {
         grid-template-columns: 1fr;
-        gap: 30px;
+        gap: 28px;
     }
-    
+
     .member-card-left {
         border-right: none;
         border-bottom: 1px solid var(--borda-clara);
         padding-right: 0;
-        padding-bottom: 30px;
+        padding-bottom: 28px;
+    }
+
+    .member-card-left .tag-container {
+        justify-content: center;
     }
 }
 
-@media (max-width: 768px) {
-    .swot-grid {
-        grid-template-columns: 1fr;
-        gap: var(--espaco-md);
-    }
-    
-    .swot-card {
-        padding: var(--espaco-md);
-    }
-
+@media (max-width: 860px) {
     .team-explorer {
         grid-template-columns: 1fr;
-        gap: 20px;
     }
-    
+
+    /* A lista de integrantes vira um carrossel horizontal no topo */
     .members-list {
+        position: static;
         flex-direction: row;
         overflow-x: auto;
-        padding-bottom: 8px;
-        scroll-snap-type: x mandatory;
+        gap: 8px;
+        margin-inline: -4px;
+        padding: 4px 4px 10px;
+        scroll-snap-type: x proximity;
         scrollbar-width: thin;
         scrollbar-color: var(--roxo-escuro) transparent;
     }
-    
+
     .member-selector {
         flex-shrink: 0;
         width: auto;
-        padding: 8px 12px;
+        padding: 8px 14px 8px 8px;
         scroll-snap-align: start;
     }
 
@@ -578,25 +596,41 @@
         height: 36px;
     }
 
-    .member-selector-info h3 {
+    .member-selector-nome {
         font-size: 0.85rem;
+        white-space: nowrap;
     }
-    
-    .member-selector-info span {
+
+    .member-selector-papel {
         display: none;
     }
 
-    .mini-swot-grid {
-        grid-template-columns: 1fr;
-        gap: 15px;
+    .member-details-container {
+        min-height: 0;
     }
+}
 
+@media (max-width: 680px) {
+    .swot-grid,
+    .mini-swot-grid,
     .soft-skills-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
     }
-    
+
+    .swot-tabs-nav {
+        padding-bottom: var(--espaco-md);
+    }
+
+    .swot-tab-btn {
+        flex: 1;
+        padding: 10px 12px;
+        font-size: 0.88rem;
+    }
+
     .member-details-container {
-        padding: var(--espaco-md);
+        padding: 16px;
+        border: none;
+        background: transparent;
+        padding-inline: 0;
     }
 }

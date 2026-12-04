@@ -1,134 +1,360 @@
-.dobra-1-hero { 
-    text-align: center; 
-    margin-bottom: var(--espaco-xl); 
+/* ---------- Hero ---------- */
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: clamp(24px, 5vw, 56px);
 }
 
-.hero-content { 
-    margin-bottom: var(--espaco-lg); 
+.hero-content h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    font-weight: 800;
+    margin-bottom: var(--espaco-md);
 }
 
-.hero-content h1 { 
-    font-size: 2.5rem; 
-    color: var(--roxo-claro); 
-    margin-bottom: var(--espaco-sm); 
+.hero-lead {
+    color: var(--texto-secundario);
+    font-size: clamp(1rem, 2.2vw, 1.12rem);
+    line-height: 1.7;
+    margin-bottom: clamp(24px, 4vw, 32px);
+    max-width: 46ch;
 }
 
-.dobra-1-hero img { 
-    max-width: 100%; 
-    border-radius: var(--raio-lg); 
-    border: 1px solid var(--borda-clara); 
-    box-shadow: var(--sombra-roxa); 
+.hero-lead strong {
+    color: var(--texto-primario);
+    font-weight: 600;
 }
 
-.dobra-2-mvv, 
-.dobra-3-acoes, 
-.dobra-4-equipe, 
-.dobra-5-localizacao { 
-    margin-bottom: var(--espaco-xl); 
+.hero-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-sm);
 }
 
-.dobra-2-mvv h2, 
-.dobra-3-acoes h2, 
-.dobra-4-equipe h2, 
-.dobra-5-localizacao h2 { 
-    text-align: center; 
-    color: var(--roxo-claro); 
-    margin-bottom: var(--espaco-lg); 
+.hero-acoes .btn-cta {
+    font-size: 0.85rem;
+    padding-inline: 26px;
 }
 
-.mvv-container { 
-    display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-    gap: var(--espaco-lg); 
+.btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 26px;
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-media);
+    color: var(--texto-primario);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color var(--transicao-padrao), background var(--transicao-padrao);
 }
 
-.mvv-item { 
-    background: var(--bg-cartao); 
-    padding: var(--espaco-lg); 
-    border-radius: var(--raio-md); 
-    border: 1px solid var(--borda-clara); 
-    text-align: center; 
+.btn-secundario:hover {
+    border-color: var(--roxo-claro);
+    background: var(--roxo-suave);
 }
 
-.mvv-item h3 { 
-    color: var(--texto-primario); 
-    margin-bottom: var(--espaco-sm); 
+.hero-foto img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    object-position: 50% 75%;
+    border-radius: var(--raio-lg);
+    border: 1px solid var(--borda-clara);
+    box-shadow: var(--sombra-roxa);
 }
 
-.cards-container { 
-    display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-    gap: var(--espaco-lg); 
+/* ---------- Missão, Visão e Valores ---------- */
+.mvv-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-md);
 }
 
-.card-acao, 
-.card-persona { 
-    background: var(--bg-cartao); 
-    padding: var(--espaco-lg); 
-    border-radius: var(--raio-md); 
-    border: 1px solid var(--borda-clara); 
-    text-align: center; 
-    text-decoration: none; 
-    color: inherit; 
-    transition: var(--transicao-padrao); 
-    display: block; 
+.mvv-item {
+    background: var(--bg-cartao);
+    padding: clamp(20px, 4vw, 32px);
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-clara);
+    position: relative;
+    overflow: hidden;
 }
 
-.card-acao:hover, 
-.card-persona:hover { 
-    transform: translateY(-5px); 
-    border-color: var(--roxo-claro); 
-    box-shadow: var(--sombra-roxa); 
+.mvv-item::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: var(--gradiente-principal);
 }
 
-.card-acao img { 
-    width: 64px; 
-    height: 64px; 
-    margin-bottom: var(--espaco-md); 
+.mvv-item h3 {
+    color: var(--roxo-claro);
+    font-size: 1.15rem;
+    margin-bottom: var(--espaco-sm);
 }
 
-.card-persona img { 
-    width: 120px; 
-    height: 120px; 
-    border-radius: 50%; 
-    object-fit: cover; 
-    margin-bottom: var(--espaco-md); 
-    border: 2px solid var(--roxo-escuro); 
+.mvv-item p {
+    color: var(--texto-secundario);
+    line-height: 1.7;
 }
 
-.card-acao h3, 
-.card-persona h3 { 
-    color: var(--texto-primario); 
-    margin-bottom: var(--espaco-sm); 
-    font-size: 1.2rem; 
-}
-
-.card-persona p { 
-    font-size: 0.9rem; 
-    color: var(--texto-secundario); 
-}
-
-.mapa-container { 
-    border-radius: var(--raio-md); 
-    overflow: hidden; 
-    border: 1px solid var(--borda-clara); 
-    margin-top: var(--espaco-md); 
+.mvv-valores {
+    grid-column: 1 / -1;
 }
 
 .lista-valores {
-    list-style-type: none;
-    text-align: left;
-    margin-top: var(--espaco-md);
-    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-sm);
 }
 
 .lista-valores li {
-    margin-bottom: var(--espaco-sm);
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    border-radius: var(--raio-sm);
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--borda-clara);
     font-size: 0.9rem;
     color: var(--texto-secundario);
-    line-height: 1.5;
+    line-height: 1.55;
 }
 
 .lista-valores strong {
     color: var(--texto-primario);
+    font-weight: 600;
+}
+
+/* ---------- Cards de ações ---------- */
+.cards-acoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+    gap: var(--espaco-md);
+}
+
+.card-acao {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-cartao);
+    padding: clamp(20px, 3vw, 28px);
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-clara);
+    text-decoration: none;
+    color: inherit;
+    transition: transform var(--transicao-padrao), border-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+.card-acao:hover {
+    transform: translateY(-4px);
+    border-color: var(--roxo-claro);
+    box-shadow: var(--sombra-roxa);
+}
+
+.card-acao-icone {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: var(--gradiente-principal);
+    margin-bottom: var(--espaco-md);
+    box-shadow: 0 8px 20px rgba(112, 68, 214, 0.35);
+}
+
+.card-acao-icone img {
+    width: 30px;
+    height: 30px;
+}
+
+.card-acao h3 {
+    color: var(--texto-primario);
+    font-size: 1.08rem;
+    margin-bottom: var(--espaco-xs);
+}
+
+.card-acao p {
+    color: var(--texto-secundario);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.card-link {
+    margin-top: var(--espaco-md);
+    color: var(--roxo-claro);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ---------- Cards da equipe ---------- */
+.cards-equipe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaco-md);
+}
+
+.card-persona {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--bg-cartao);
+    padding: clamp(20px, 3vw, 28px) 16px;
+    border-radius: var(--raio-md);
+    border: 1px solid var(--borda-clara);
+    text-decoration: none;
+    color: inherit;
+    transition: transform var(--transicao-padrao), border-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+.card-persona:hover {
+    transform: translateY(-4px);
+    border-color: var(--roxo-claro);
+    box-shadow: var(--sombra-roxa);
+}
+
+.card-persona img {
+    width: clamp(88px, 22vw, 120px);
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: var(--espaco-md);
+    border: 3px solid var(--roxo-escuro);
+}
+
+.card-persona h3 {
+    color: var(--texto-primario);
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.card-persona p {
+    font-size: 0.8rem;
+    color: var(--roxo-claro);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* ---------- Localização ---------- */
+.localizacao address {
+    font-style: normal;
+    color: var(--texto-secundario);
+    margin-top: var(--espaco-xs);
+    line-height: 1.7;
+}
+
+.mapa-container {
+    border-radius: var(--raio-md);
+    overflow: hidden;
+    border: 1px solid var(--borda-clara);
+}
+
+.mapa-container iframe {
+    width: 100%;
+    height: clamp(260px, 45vw, 380px);
+    border: 0;
+    filter: grayscale(0.2) contrast(1.05);
+}
+
+.mapa-link {
+    text-align: center;
+    margin-top: var(--espaco-md);
+}
+
+.mapa-link a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.mapa-link a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 860px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-lead {
+        margin-inline: auto;
+    }
+
+    .hero-acoes {
+        justify-content: center;
+    }
+
+    .hero-foto img {
+        aspect-ratio: 4 / 3;
+        object-position: 50% 80%;
+    }
+
+    .cards-equipe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .mvv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-acoes > * {
+        flex: 1 1 100%;
+    }
+
+    .cards-acoes {
+        gap: var(--espaco-sm);
+    }
+
+    .card-acao {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 16px;
+        align-items: start;
+    }
+
+    .card-acao-icone {
+        grid-row: span 3;
+        width: 48px;
+        height: 48px;
+        margin-bottom: 0;
+    }
+
+    .card-acao-icone img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .card-link {
+        margin-top: var(--espaco-xs);
+    }
+
+    .cards-equipe {
+        gap: var(--espaco-sm);
+    }
+
+    .card-persona {
+        padding: 18px 10px;
+    }
+
+    .card-persona h3 {
+        font-size: 0.88rem;
+    }
+
+    .card-persona p {
+        font-size: 0.68rem;
+    }
 }
